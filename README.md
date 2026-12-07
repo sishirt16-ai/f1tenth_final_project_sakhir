@@ -182,3 +182,5 @@ ros2 bag play f1tenth_run_01 --rate 0.5
 ## 10. Oral Project Defense Preparation
 
 See [`docs/ORAL_DEFENSE_GUIDE.md`](docs/ORAL_DEFENSE_GUIDE.md) for detailed technical answers covering ROS 2 architecture, symmetric Disparity Extender math, adaptive depth-aware gap splitting, PID wall-following opponents, spatial-hysteresis lap counting, and `ros2 bag` workflows.
+## yt code
+https://youtu.be/rZmoVrlLeXg?si=X27tf9uYLNAkM8wS
