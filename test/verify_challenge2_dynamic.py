@@ -17,7 +17,7 @@ import csv
 import json
 import numpy as np
 
-PROJECT_DIR = "/home/user/.gemini/antigravity/scratch/f1tenth_final_project_sakhir"
+PROJECT_DIR = "/home/user/f1tenth_final_project_sakhir"
 sys.path.insert(0, PROJECT_DIR)
 sys.path.insert(0, "/home/user/F1Tenth-Repository/f1tenth_gym/gym")
 

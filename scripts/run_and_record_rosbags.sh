@@ -2,7 +2,7 @@
 # Build ROS 2 workspace packages & record verified isolated ROS 2 bags for Sakhir Challenge 1 & 2
 set -e
 
-PROJ_DIR="/home/user/.gemini/antigravity/scratch/f1tenth_final_project_sakhir"
+PROJ_DIR="/home/user/f1tenth_final_project_sakhir"
 BAG_DIR="$PROJ_DIR/rosbags"
 mkdir -p "$BAG_DIR"
 

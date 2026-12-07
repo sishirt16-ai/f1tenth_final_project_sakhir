@@ -12,7 +12,7 @@ set -e
 
 MODE="${1:-challenge1}"
 DURATION="${2:-}"
-PROJ_DIR="/home/user/.gemini/antigravity/scratch/f1tenth_final_project_sakhir"
+PROJ_DIR="/home/user/f1tenth_final_project_sakhir"
 OUT_DIR="/home/user/F1Tenth-Repository/videos"
 mkdir -p "$OUT_DIR" "$PROJ_DIR/media"
 

@@ -59,7 +59,7 @@ class MultiAgentFTGNode(Node):
         self.declare_parameter('opp_right_dist', 0.46) # Right-wall target clearance for opponents in m (meters)
         self.declare_parameter(
             'centerline_csv',
-            '/home/user/.gemini/antigravity/scratch/f1tenth_final_project_sakhir/maps/Sakhir_centerline.csv',
+            '/home/user/f1tenth_final_project_sakhir/maps/Sakhir_centerline.csv',
         )
         self.declare_parameter('csv_log_path', 'data/ros2_challenge2_laps.csv')
 

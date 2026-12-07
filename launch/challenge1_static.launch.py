@@ -102,12 +102,12 @@ def generate_launch_description():
             package='rviz2',
             executable='rviz2',
             name='rviz',
-            arguments=['-d', '/home/user/.gemini/antigravity/scratch/f1tenth_final_project_sakhir/config/sakhir_final.rviz'],
+            arguments=['-d', '/home/user/f1tenth_final_project_sakhir/config/sakhir_final.rviz'],
         ),
         ExecuteProcess(
             cmd=[
                 'python3',
-                '/home/user/.gemini/antigravity/scratch/f1tenth_final_project_sakhir/f1tenth_final_project_sakhir/rviz_telemetry_hud.py',
+                '/home/user/f1tenth_final_project_sakhir/f1tenth_final_project_sakhir/rviz_telemetry_hud.py',
                 '--mode', 'challenge1',
             ],
             output='screen',

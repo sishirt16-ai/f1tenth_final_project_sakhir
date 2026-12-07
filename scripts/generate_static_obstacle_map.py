@@ -18,7 +18,7 @@ SRC_MAPS_DIR = "/home/user/F1Tenth-Repository/src/f1tenth_gym_ros/maps"
 SRC_MAP_PNG = os.path.join(SRC_MAPS_DIR, "Sakhir_map.png")
 SRC_MAP_YAML = os.path.join(SRC_MAPS_DIR, "Sakhir_map.yaml")
 
-PROJECT_DIR = "/home/user/.gemini/antigravity/scratch/f1tenth_final_project_sakhir"
+PROJECT_DIR = "/home/user/f1tenth_final_project_sakhir"
 MAPS_DIR = os.path.join(PROJECT_DIR, "maps")
 DATA_DIR = os.path.join(PROJECT_DIR, "data")
 MEDIA_DIR = os.path.join(PROJECT_DIR, "media")
