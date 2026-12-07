@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>f1tenth_final_project_sakhir</name>
+  <version>1.0.0</version>
+  <description>
+    Final Project - Reactive Follow-the-Gap Controller Competition in F1Tenth (Sakhir Track, Group 2).
+    Includes Challenge 1 (5 Static Obstacles, 10 Collision-Free Laps) and Challenge 2 (4-Robot Dynamic
+    Overtaking with 5m Formation, 10 Collision-Free Laps), Automatic Lap Counter, Lap Timer, RViz HUD,
+    and ROS 2 Bag Recording Utilities.
+  </description>
+  <maintainer email="sishir.tamang@example.com">Sishir Tamang</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>ackermann_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

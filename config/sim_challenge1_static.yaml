@@ -1,0 +1,25 @@
+# F1Tenth Gym ROS Bridge Configuration — Challenge 1 (Static Obstacles)
+# Track: Sakhir (Group 2) with 5 Static Obstacles
+bridge:
+  ros__parameters:
+    ego_namespace: 'ego_racecar'
+    ego_scan_topic: 'scan'
+    ego_odom_topic: 'odom'
+    ego_opp_odom_topic: 'opp_odom'
+    ego_drive_topic: 'drive'
+
+    scan_distance_to_base_link: 0.0
+    scan_fov: 4.7
+    scan_beams: 1080
+
+    map_path: '/home/user/F1Tenth-Repository/src/f1tenth_gym_ros/maps/Sakhir_obs_map'
+    map_img_ext: '.png'
+
+    num_agent: 1
+
+    # Ego starting pose on Sakhir main straight
+    sx: 0.0
+    sy: 0.0
+    stheta: 1.5248
+
+    kb_teleop: false

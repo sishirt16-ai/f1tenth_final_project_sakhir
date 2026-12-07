@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+install/
+log/
+rosbags/*.log
+rosbags/*/*.db3
+rosbags/data/
+.DS_Store

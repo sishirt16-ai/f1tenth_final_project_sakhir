@@ -1,0 +1,67 @@
+{
+  "track": "Sakhir",
+  "total_length_m": 438.93,
+  "num_obstacles": 5,
+  "obstacles": [
+    {
+      "id": 1,
+      "name": "Obstacle_1",
+      "s_m": 52.78,
+      "side": "left",
+      "lateral_offset_m": 0.4,
+      "size_m": 0.42,
+      "x": 1.9432,
+      "y": 52.7378,
+      "theta": 1.5345,
+      "curvature": 0.0
+    },
+    {
+      "id": 2,
+      "name": "Obstacle_2",
+      "s_m": 114.33,
+      "side": "right",
+      "lateral_offset_m": -0.4,
+      "size_m": 0.42,
+      "x": 54.5723,
+      "y": 50.5178,
+      "theta": -0.1947,
+      "curvature": 0.0
+    },
+    {
+      "id": 3,
+      "name": "Obstacle_3",
+      "s_m": 205.87,
+      "side": "left",
+      "lateral_offset_m": 0.4,
+      "size_m": 0.42,
+      "x": 24.4063,
+      "y": 31.6234,
+      "theta": 1.4109,
+      "curvature": 0.0
+    },
+    {
+      "id": 4,
+      "name": "Obstacle_4",
+      "s_m": 301.41,
+      "side": "right",
+      "lateral_offset_m": -0.4,
+      "size_m": 0.42,
+      "x": 32.7559,
+      "y": -3.1976,
+      "theta": 1.2044,
+      "curvature": 0.00136
+    },
+    {
+      "id": 5,
+      "name": "Obstacle_5",
+      "s_m": 376.57,
+      "side": "left",
+      "lateral_offset_m": 0.4,
+      "size_m": 0.42,
+      "x": 23.2138,
+      "y": -27.4306,
+      "theta": -2.6331,
+      "curvature": 2e-05
+    }
+  ]
+}

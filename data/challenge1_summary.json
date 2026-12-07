@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "collided": false,
+  "laps_completed": 10,
+  "lap_times": [
+    55.16,
+    54.17,
+    54.29,
+    54.25,
+    54.23,
+    54.41,
+    54.47,
+    54.18,
+    54.44,
+    54.1
+  ],
+  "best_lap_s": 54.1,
+  "avg_lap_s": 54.37,
+  "total_time_s": 543.71,
+  "max_speed_mps": 9.5,
+  "min_obstacle_clearance_m": {
+    "1": 0.56,
+    "2": 0.532,
+    "3": 0.54,
+    "4": 0.479,
+    "5": 0.596
+  }
+}

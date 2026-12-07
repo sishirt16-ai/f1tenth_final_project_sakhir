@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "collided": false,
+  "collision_info": null,
+  "laps_per_robot": {
+    "ego_racecar": 19,
+    "opp1_racecar": 10,
+    "opp2_racecar": 10,
+    "opp3_racecar": 10
+  },
+  "ego_lap_times": [
+    63.95,
+    63.81,
+    63.93,
+    63.72,
+    64.47,
+    63.82,
+    64.16,
+    63.74,
+    65.02,
+    63.75,
+    64.33,
+    63.73,
+    64.06,
+    63.93,
+    63.88,
+    64.61,
+    63.75,
+    63.89,
+    63.85
+  ],
+  "opp_best_laps_s": {
+    "opp1_racecar": 122.67,
+    "opp2_racecar": 120.35,
+    "opp3_racecar": 117.84
+  },
+  "ego_best_lap_s": 63.72,
+  "ego_avg_lap_s": 64.0211,
+  "ego_max_speed_mps": 7.4,
+  "total_overtakes": 53,
+  "overtakes_per_opponent": {
+    "opp1_racecar": 20,
+    "opp2_racecar": 17,
+    "opp3_racecar": 16
+  },
+  "min_car_to_car_dist_m": 0.657,
+  "total_sim_time_s": 1230.47
+}

@@ -1,0 +1,41 @@
+{
+  "track": "Sakhir",
+  "spacing_m": 5.0,
+  "robots": [
+    {
+      "namespace": "ego_racecar",
+      "label": "Ego (Rear)",
+      "s_m": 0.0,
+      "x": 0.0,
+      "y": 0.0,
+      "theta": 1.5248
+    },
+    {
+      "namespace": "opp1_racecar",
+      "label": "Opp 1 (+5m)",
+      "s_m": 5.0,
+      "x": 0.2268,
+      "y": 4.9948,
+      "theta": 1.5242,
+      "dist_from_prev_m": 4.9999
+    },
+    {
+      "namespace": "opp2_racecar",
+      "label": "Opp 2 (+10m)",
+      "s_m": 10.0,
+      "x": 0.4524,
+      "y": 9.9897,
+      "theta": 1.5233,
+      "dist_from_prev_m": 5.0
+    },
+    {
+      "namespace": "opp3_racecar",
+      "label": "Opp 3 (+15m)",
+      "s_m": 15.0,
+      "x": 0.6784,
+      "y": 14.9846,
+      "theta": 1.5247,
+      "dist_from_prev_m": 5.0
+    }
+  ]
+}

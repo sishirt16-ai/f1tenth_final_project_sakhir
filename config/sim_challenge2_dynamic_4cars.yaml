@@ -1,0 +1,56 @@
+# F1Tenth Gym ROS Bridge Configuration — Challenge 2 (Dynamic Overtaking)
+# Track: Sakhir (Group 2) — 4 Robots spaced 5.00m apart (Ego starts at Rear)
+bridge:
+  ros__parameters:
+    ego_namespace: 'ego_racecar'
+    ego_scan_topic: 'scan'
+    ego_odom_topic: 'odom'
+    ego_opp_odom_topic: 'opp_odom'
+    ego_drive_topic: 'drive'
+
+    opp_namespace: 'opp1_racecar'
+    opp_scan_topic: 'opp1_scan'
+    opp_odom_topic: 'odom'
+    opp_ego_odom_topic: 'opp_odom'
+    opp_drive_topic: 'opp1_drive'
+
+    opp2_namespace: 'opp2_racecar'
+    opp2_scan_topic: 'opp2_scan'
+    opp2_odom_topic: 'odom'
+    opp2_drive_topic: 'opp2_drive'
+
+    opp3_namespace: 'opp3_racecar'
+    opp3_scan_topic: 'opp3_scan'
+    opp3_odom_topic: 'odom'
+    opp3_drive_topic: 'opp3_drive'
+
+    scan_distance_to_base_link: 0.0
+    scan_fov: 4.7
+    scan_beams: 1080
+
+    map_path: '/home/user/F1Tenth-Repository/src/f1tenth_gym_ros/maps/Sakhir_map'
+    map_img_ext: '.png'
+
+    num_agent: 4
+
+    # Ego starts at the REAR of the 4-robot formation (s = 0.0m)
+    sx: 0.0
+    sy: 0.0
+    stheta: 1.5248
+
+    # Opponent 1 (+5.00m ahead of Ego)
+    sx1: 0.2268
+    sy1: 4.9948
+    stheta1: 1.5242
+
+    # Opponent 2 (+10.00m ahead of Ego, +5.00m ahead of Opp 1)
+    sx2: 0.4524
+    sy2: 9.9897
+    stheta2: 1.5233
+
+    # Opponent 3 (+15.00m ahead of Ego, +5.00m ahead of Opp 2)
+    sx3: 0.6784
+    sy3: 14.9846
+    stheta3: 1.5247
+
+    kb_teleop: false
