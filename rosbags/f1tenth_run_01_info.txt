@@ -1,0 +1,20 @@
+
+Files:             f1tenth_run_01_0.db3
+Bag size:          17.3 MiB
+Storage id:        sqlite3
+Duration:          9.842799225s
+Start:             Dec  7 2026 13:48:51.926390097 (1796618931.926390097)
+End:               Dec  7 2026 13:49:01.769189322 (1796618941.769189322)
+Messages:          24545
+Topic information: Topic: /ftg_target_marker | Type: visualization_msgs/msg/Marker | Count: 2433 | Serialization Format: cdr
+                   Topic: /ftg_path | Type: nav_msgs/msg/Path | Count: 20 | Serialization Format: cdr
+                   Topic: /ftg_hud_marker | Type: visualization_msgs/msg/Marker | Count: 4866 | Serialization Format: cdr
+                   Topic: /ftg_trajectory_marker | Type: visualization_msgs/msg/Marker | Count: 20 | Serialization Format: cdr
+                   Topic: /drive | Type: ackermann_msgs/msg/AckermannDriveStamped | Count: 2434 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 9836 | Serialization Format: cdr
+                   Topic: /scan | Type: sensor_msgs/msg/LaserScan | Count: 2459 | Serialization Format: cdr
+                   Topic: /parameter_events | Type: rcl_interfaces/msg/ParameterEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /ego_racecar/odom | Type: nav_msgs/msg/Odometry | Count: 2460 | Serialization Format: cdr
+                   Topic: /events/write_split | Type: rosbag2_interfaces/msg/WriteSplitEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /rosout | Type: rcl_interfaces/msg/Log | Count: 17 | Serialization Format: cdr
+
